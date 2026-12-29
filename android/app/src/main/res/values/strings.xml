@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="brands_title">Which cameras work?</string>
+    <string name="brands_intro">Almost every camera with ONVIF, a standard that most brands share. Old recordings and family logins need a CP PLUS or Dahua recorder for now.</string>
+    <string name="brands_cp_plus_name">CP PLUS</string>
+    <string name="brands_cp_plus_text">Live video, settings, old recordings and family logins.</string>
+    <string name="brands_dahua_name">Dahua</string>
+    <string name="brands_dahua_text">Uses the same system as CP PLUS.</string>
+    <string name="brands_trueview_name">Trueview</string>
+    <string name="brands_trueview_text">Live video and settings, on models with ONVIF.</string>
+    <string name="brands_hikvision_name">Hikvision</string>
+    <string name="brands_hikvision_text">On the camera\'s web page, open Configuration, Network, Advanced Settings, Integration Protocol. Switch on ONVIF and add a user there. Sign in here with that user.</string>
+    <string name="brands_tapo_name">TP-Link Tapo</string>
+    <string name="brands_tapo_text">In the Tapo app, make a camera account. Sign in here with it. Battery cameras do not work.</string>
+    <string name="brands_imou_ezviz_name">Imou and EZVIZ</string>
+    <string name="brands_imou_ezviz_text">Some models only. Switch on ONVIF or RTSP in their own app first.</string>
+    <string name="brands_others_name">Prama, Godrej, Honeywell, Uniview, Zebronics, Secureye and others</string>
+    <string name="brands_others_text">If the box or the manual says ONVIF, live video should work.</string>
+    <string name="brands_maker_app_name">Cameras that only work with their maker\'s app</string>
+    <string name="brands_maker_app_text">Ring, Nest, most Xiaomi cameras and most battery cameras.</string>
+    <string name="brands_works">Works</string>
+    <string name="brands_works_after_change">Works after a change</string>
+    <string name="brands_does_not_work">Does not work</string>
+    <string name="brands_footer">Tried on real devices so far: CP PLUS. Did yours work? Please tell us on the project page.</string>
+    <string name="brands_done">Done</string>
+</resources>

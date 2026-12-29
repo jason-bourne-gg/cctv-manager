@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="brands_title">कौन से कैमरे काम करते हैं?</string>
+    <string name="brands_intro">ONVIF वाले लगभग हर कैमरे। ONVIF एक मानक है जिसे ज़्यादातर ब्रांड साझा करते हैं। पुरानी रिकॉर्डिंग और परिवार के लॉगिन के लिए फ़िलहाल CP PLUS या Dahua रिकॉर्डर चाहिए।</string>
+    <string name="brands_cp_plus_name">CP PLUS</string>
+    <string name="brands_cp_plus_text">लाइव वीडियो, सेटिंग्स, पुरानी रिकॉर्डिंग और परिवार के लॉगिन।</string>
+    <string name="brands_dahua_name">Dahua</string>
+    <string name="brands_dahua_text">CP PLUS वाला ही सिस्टम इस्तेमाल करता है।</string>
+    <string name="brands_trueview_name">Trueview</string>
+    <string name="brands_trueview_text">ONVIF वाले मॉडल पर लाइव वीडियो और सेटिंग्स।</string>
+    <string name="brands_hikvision_name">Hikvision</string>
+    <string name="brands_hikvision_text">कैमरे के वेब पेज पर Configuration, Network, Advanced Settings, Integration Protocol खोलें। ONVIF चालू करें और वहाँ एक उपयोगकर्ता जोड़ें। यहाँ उसी उपयोगकर्ता से साइन इन करें।</string>
+    <string name="brands_tapo_name">TP-Link Tapo</string>
+    <string name="brands_tapo_text">Tapo ऐप में कैमरा अकाउंट बनाएँ। यहाँ उसी से साइन इन करें। बैटरी वाले कैमरे काम नहीं करते।</string>
+    <string name="brands_imou_ezviz_name">Imou और EZVIZ</string>
+    <string name="brands_imou_ezviz_text">कुछ मॉडल ही। पहले उनके अपने ऐप में ONVIF या RTSP चालू करें।</string>
+    <string name="brands_others_name">Prama, Godrej, Honeywell, Uniview, Zebronics, Secureye और अन्य</string>
+    <string name="brands_others_text">अगर बॉक्स या मैनुअल में ONVIF लिखा है, तो लाइव वीडियो काम करना चाहिए।</string>
+    <string name="brands_maker_app_name">केवल अपने निर्माता के ऐप से चलने वाले कैमरे</string>
+    <string name="brands_maker_app_text">Ring, Nest, ज़्यादातर Xiaomi कैमरे और ज़्यादातर बैटरी वाले कैमरे।</string>
+    <string name="brands_works">काम करता है</string>
+    <string name="brands_works_after_change">बदलाव के बाद काम करता है</string>
+    <string name="brands_does_not_work">काम नहीं करता</string>
+    <string name="brands_footer">अब तक असली डिवाइस पर आज़माया गया: CP PLUS। क्या आपका कैमरा काम किया? कृपया प्रोजेक्ट पेज पर हमें बताएँ।</string>
+    <string name="brands_done">हो गया</string>
+</resources>
